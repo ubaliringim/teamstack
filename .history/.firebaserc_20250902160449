@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "myglotv"
+  },
+  "targets": {
+    "myglobtv": {
+      "hosting": {
+        "teamstack": [
+          "teamstack"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

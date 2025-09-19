@@ -1,0 +1,18 @@
+{
+    "Hosting": {
+        "site": "teamstack",
+        "public": "dist",
+        "target": "teamstack",
+        "ignore": [
+            "firebase.json",
+            "**/.*",
+            "**/node_modules/**"
+        ],
+        "rewrites": [
+            {
+                "source": "**",
+                "destination": "/index.html"
+            }
+        ]
+    }
+}
